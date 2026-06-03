@@ -1,0 +1,14 @@
+{
+  "notifications": [],
+  "logs": [
+    {
+      "timestamp": "2026-06-03T10:05:29.270Z",
+      "stack": "backend",
+      "level": "info",
+      "package": "handler",
+      "message": "Notification backend service initialized on port 3000",
+      "status": "failed",
+      "error": "Request failed with status code 400"
+    }
+  ]
+}
